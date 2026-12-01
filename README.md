@@ -1,5 +1,5 @@
 # Student-Management-System (Console Application)
-menu-driven Student Management System 
+menu-driven Python application
 
 Project Features
 
