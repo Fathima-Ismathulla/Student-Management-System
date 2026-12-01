@@ -1,5 +1,6 @@
 # Student-Management-System (Console Application)
 Project Features
+
   Add Student,
   View All Students,
   Search Student by ID,
@@ -7,7 +8,9 @@ Project Features
   Delete Student,
   Display Grade Report,
   Exit Application.
+  
 Bonus Features
+
   Validate Student ID,
   Validate Marks (0–100),
   Calculate Grades Automatically,
